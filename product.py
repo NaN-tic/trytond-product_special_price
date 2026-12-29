@@ -37,6 +37,18 @@ class ProductSpecialPrice(ModelSQL, CompanyValueMixin):
             }, depends=['company'])
     special_price = fields.Numeric("Special Price", digits=price_digits)
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.template:
+            parts.append(self.template.rec_name)
+        if self.special_price is not None:
+            parts.append(str(self.special_price))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('template.rec_name', *clause[1:])]
+
 
 class Product(metaclass=PoolMeta):
     __name__ = 'product.product'
