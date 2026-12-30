@@ -41,3 +41,19 @@ msgstr "Preu especial"
 msgctxt "selection:sale.shop,type_special_price:"
 msgid "Special Pricelist"
 msgstr "Tarifa especial"
+
+msgctxt "field:product.special_price,special_price:"
+msgid "Special Price"
+msgstr "Preu especial"
+
+msgctxt "field:product.special_price,template:"
+msgid "Template"
+msgstr "Plantilla"
+
+msgctxt "field:product.template,special_prices:"
+msgid "Special Prices"
+msgstr "Preus especials"
+
+msgctxt "model:product.special_price,string:"
+msgid "Product Special Price"
+msgstr "Preu especial del producte"
